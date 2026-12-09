@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027年に通過したいシナリオリストジェネレーター</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>2027年に通過したいシナリオリストジェネレーター</h1>
+    <p class="description">
+      あなたのTRPGライフを一枚の画像に。
+    </p>
+
+    <section class="editor">
+      
+<section class="editor">
+  <h2>リストの作成者</h2>
+
+  <div class="input-area">
+    <input
+      type="text"
+      id="userName"
+      placeholder="お名前を入力"
+      oninput="updatePoster()"
+    />
+  </div>
+
+  <h2>シナリオを登録</h2>
+
+  <div class="input-area">
+    <input
+      type="text"
+      id="scenarioInput"
+      placeholder="シナリオ名を入力"
+    />
+    <button onclick="addScenario()">追加</button>
+  </div>
+
+  <p id="count">0 / 10 件</p>
+  <ul id="scenarioList"></ul>
+</section>
+
+    </section>
+
+    <section class="preview">
+      <div class="poster" id="poster">
+
+        <div class="poster-header">
+          <span>MY TRPG JOURNAL</span>
+          <span>VOL. 2027</span>
+        </div>
+
+        <p class="poster-author" id="posterAuthor"></p>
+        <div class="poster-title">
+          <p>MY WISHLIST</p>
+          <h2>2027年に通過したい</h2>
+          <h2 class="accent">シナリオ10選</h2>
+          <p>10 STORIES TO EXPERIENCE</p>
+        </div>
+
+        <div class="poster-list" id="posterList">
+          <p class="empty-message">
+            シナリオを登録してください
+          </p>
+        </div>
+
+        <div class="poster-footer">
+          A YEAR OF STORIES TO EXPERIENCE.
+        </div>
+
+      </div>
+       <button onclick="savePoster()">PNG画像を保存</button>
+       <button onclick="shareToX()">Xに投稿する</button>
+       <p class="x-note">
+  ※ Xに投稿する際は、保存した画像を忘れずに添付してください！
+</p>
+    </section>
+<footer class="site-footer">
+  <p>Created by さゆかな/SyKn</p>
+  <a href="https://x.com/sayukana_TRPG" target="_blank">
+    X：@sayukana_TRPG
+  </a>
+</footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
